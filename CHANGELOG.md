@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-05)
+## Unreleased (2026-12-12)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`7805947`](https://github.com/stdlib-js/stdlib/commit/78059478eb198e219b63143fb7e4d384a1732a89) - **refactor:** use `constants/float32/nan` in `math/base/special/logitf` [(#17404)](https://github.com/stdlib-js/stdlib/pull/17404) _(by Kartik)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`8f62240`](https://github.com/stdlib-js/stdlib/commit/8f622403b8f6ff3781a17dc7ceb077e341e91aa3) - **docs:** clean-up [(#16084)](https://github.com/stdlib-js/stdlib/pull/16084) _(by Philipp Burckhardt)_
 -   [`ed6a07c`](https://github.com/stdlib-js/stdlib/commit/ed6a07cf30ce2dc190222bc04cb54bb4137241af) - **test:** migrate `math/base/special/logitf` to ULP-based assertions [(#14456)](https://github.com/stdlib-js/stdlib/pull/14456) _(by Athan Reines)_
@@ -27,10 +28,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
+-   Kartik
 -   Philipp Burckhardt
 
 </section>
